@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Louqta/Louqta.csproj" />
+  <Project Path="LouqtaBusinessLayer/LouqtaBusinessLayer.csproj" />
+  <Project Path="LouqtaDataAccessLayer/LouqtaDataAccessLayer.csproj" />
+</Solution>

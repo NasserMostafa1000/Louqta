@@ -1,0 +1,12 @@
+E:\Louqta\LouqtaDataAccessLayer\bin\Debug\net9.0\LouqtaDataAccessLayer.deps.json
+E:\Louqta\LouqtaDataAccessLayer\bin\Debug\net9.0\LouqtaDataAccessLayer.dll
+E:\Louqta\LouqtaDataAccessLayer\bin\Debug\net9.0\LouqtaDataAccessLayer.pdb
+E:\Louqta\LouqtaDataAccessLayer\obj\Debug\net9.0\LouqtaDataAccessLayer.csproj.AssemblyReference.cache
+E:\Louqta\LouqtaDataAccessLayer\obj\Debug\net9.0\LouqtaDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\Louqta\LouqtaDataAccessLayer\obj\Debug\net9.0\LouqtaDataAccessLayer.AssemblyInfoInputs.cache
+E:\Louqta\LouqtaDataAccessLayer\obj\Debug\net9.0\LouqtaDataAccessLayer.AssemblyInfo.cs
+E:\Louqta\LouqtaDataAccessLayer\obj\Debug\net9.0\LouqtaDataAccessLayer.csproj.CoreCompileInputs.cache
+E:\Louqta\LouqtaDataAccessLayer\obj\Debug\net9.0\LouqtaDataAccessLayer.dll
+E:\Louqta\LouqtaDataAccessLayer\obj\Debug\net9.0\refint\LouqtaDataAccessLayer.dll
+E:\Louqta\LouqtaDataAccessLayer\obj\Debug\net9.0\LouqtaDataAccessLayer.pdb
+E:\Louqta\LouqtaDataAccessLayer\obj\Debug\net9.0\ref\LouqtaDataAccessLayer.dll

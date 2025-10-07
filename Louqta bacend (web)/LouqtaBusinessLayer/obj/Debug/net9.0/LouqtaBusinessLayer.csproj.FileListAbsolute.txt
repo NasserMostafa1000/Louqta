@@ -1,0 +1,15 @@
+E:\Louqta\LouqtaBusinessLayer\bin\Debug\net9.0\LouqtaBusinessLayer.deps.json
+E:\Louqta\LouqtaBusinessLayer\bin\Debug\net9.0\LouqtaBusinessLayer.dll
+E:\Louqta\LouqtaBusinessLayer\bin\Debug\net9.0\LouqtaBusinessLayer.pdb
+E:\Louqta\LouqtaBusinessLayer\bin\Debug\net9.0\LouqtaDataAccessLayer.dll
+E:\Louqta\LouqtaBusinessLayer\bin\Debug\net9.0\LouqtaDataAccessLayer.pdb
+E:\Louqta\LouqtaBusinessLayer\obj\Debug\net9.0\LouqtaBusinessLayer.csproj.AssemblyReference.cache
+E:\Louqta\LouqtaBusinessLayer\obj\Debug\net9.0\LouqtaBusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\Louqta\LouqtaBusinessLayer\obj\Debug\net9.0\LouqtaBusinessLayer.AssemblyInfoInputs.cache
+E:\Louqta\LouqtaBusinessLayer\obj\Debug\net9.0\LouqtaBusinessLayer.AssemblyInfo.cs
+E:\Louqta\LouqtaBusinessLayer\obj\Debug\net9.0\LouqtaBusinessLayer.csproj.CoreCompileInputs.cache
+E:\Louqta\LouqtaBusinessLayer\obj\Debug\net9.0\LouqtaBu.0E838622.Up2Date
+E:\Louqta\LouqtaBusinessLayer\obj\Debug\net9.0\LouqtaBusinessLayer.dll
+E:\Louqta\LouqtaBusinessLayer\obj\Debug\net9.0\refint\LouqtaBusinessLayer.dll
+E:\Louqta\LouqtaBusinessLayer\obj\Debug\net9.0\LouqtaBusinessLayer.pdb
+E:\Louqta\LouqtaBusinessLayer\obj\Debug\net9.0\ref\LouqtaBusinessLayer.dll
